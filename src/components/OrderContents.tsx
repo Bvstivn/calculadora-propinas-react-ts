@@ -16,9 +16,7 @@ export default function OrderContents({
     <div>
       <h2 className="text-4xl font-black">Consumo</h2>
       <div className="space-y-3 mt-10">
-        {order.length === 0 ? (
-          <p className="text-center">La orden esta vacia</p>
-        ) : (
+        {
           order.map((item) => (
             <div
               key={item.id}
@@ -41,7 +39,7 @@ export default function OrderContents({
               </button>
             </div>
           ))
-        )}
+        }
       </div>
     </div>
   );
